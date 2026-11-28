@@ -1,0 +1,11 @@
+# Build output
+build/
+
+# Compiled command-line test tools
+tricapture_tone
+tricapture_record
+
+# Recordings made while testing
+*.wav
+
+.DS_Store
